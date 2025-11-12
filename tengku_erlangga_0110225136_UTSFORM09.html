@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTSFORM09</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>FORM BERITA</h1>
+        <div class="breadcumbs">
+            <a href="#">Home></a>
+            <a href="#">Admin></a>
+            <a style="text-decoration: none; color: black;" href="#">Kelola Mesjid</a>
+        </div>
+    </nav>
+    <div class="container">
+        <form action="">
+            <div>
+                <label for="nama_masjid">Nama Masjid</label><br>
+                <input type="text" id="nama_masjid" name="nama_masjid">
+            </div>
+            <div>
+                <label for="judul">Judul Berita</label><br>
+                <input type="text" id="judul" name="judul">
+            </div>
+            <div>
+                <label for="isi">Isi Berita</label><br>
+                <textarea id="isi" name="isi" rows="10"></textarea>
+            </div>
+            <div>
+                <label for="penulis">Penulis</label><br>
+                <input type="text" id="penulis" name="penulis">
+            </div>
+            <div>
+                <label for="tanggal_terbit">Tanggal Terbit</label><br>
+                <input type="date" id="tanggal_terbit" name="tanggal_terbit">
+            </div>
+            <div class="status_berita">
+                <label for="status_berita">Status Berita</label><br>
+                <input type="radio" id="status_berita" name="status_berita" value="Draft">
+                <label for="status_berita">Draft</label>
+                <input type="radio" id="status_berita" name="status_berita" value="Submit">
+                <label for="status_berita">Submit</label>
+                <input type="radio" id="status_berita" name="status_berita" value="Review">
+                <label for="status_berita">Review</label>
+                <input type="radio" id="status_berita" name="status_berita" value="Reject">
+                <label for="status_berita">Reject</label>
+                <input type="radio" id="status_berita" name="status_berita" value="Approve">
+                <label for="status_berita">Approve</label>
+            </div>
+            <button type="submit">Simpan</button>
+            <button type="button">Update</button>
+            <button type="button">Hapus</button>
+        </form>
+    </div>
+</body>
+</html>
